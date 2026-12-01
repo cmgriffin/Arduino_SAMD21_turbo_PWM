@@ -192,7 +192,7 @@ int TurboPWM::analogWrite(int pin, unsigned int dutyCycle)
   return 1;
 }
 
-int TurboPWM::analogWriteRaw(int pin, unsigned int count);
+int TurboPWM::analogWriteRaw(int pin, unsigned int count)
 {
   // Check if an acceptable pin is used
   unsigned int i;
